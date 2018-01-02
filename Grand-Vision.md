@@ -30,4 +30,4 @@ There are numerous examples of how such architecture can be utilized. Here are a
     * Sonm node
     * Iexec node
     * Which means that we could run both sonm/iexec node almost instantly had we implemented GU
-* 
+* Regular Golem node connected to regular golem network on one side and Golem Unlimited cluster/clusters on the other side. This way golem gateway is seen by the golem network as a super computer with caps more or less equal to the overal caps of the GU clusters available to the gateway.
