@@ -1,6 +1,6 @@
 # Kind of a grand vision
 
-Golem Unlimited is a broadly understood Golem which can be run in a trusted environment (whatever the definition of trusted environment is) possibly in a host-direct mode. The idea here is to make distributed infrastructure setup as easy as possible. 
+Golem Unlimited is a broadly understood Golem which can be run in a trusted environment (whatever the definition of trusted environment is), possibly in a host-direct mode. The idea here is to make distributed infrastructure setup as easy as possible. 
 
 There are a few flavors of Golem Unlimited
 
