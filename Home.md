@@ -1,4 +1,4 @@
 Welcome to the golem-unlimited wiki!
 
-* [[Big vision]]
+* [[Grand vision]]
 * [[Random ideas]]
