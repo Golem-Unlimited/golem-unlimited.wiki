@@ -23,5 +23,11 @@ There are numerous examples of how such architecture can be utilized. Here are a
     * With such low level architecture in place one can think of running optimized mining pool. Gateway node runs an app that decides which crypto is optimal to mine with specified setup (caps of each node are known) and dispatches mining tasks to the nodes according to some optimization function. This can be done automatically or even by a human operator (which means remotely killing and running mining processes) - pretty similar to a control hub monitoring remote VMs.
     * In addition the gateway node may also decide to calculate golem tasks instead of mining tasks. Gateway node is responsible for monitoring prices and availability of golem tasks as well as prices of crypto that can be mined
     * The underlying cluster can even be used as a render farm
-
-# Version 2
+* Secure hardware
+    * It can be either Golem Unlimited run on a node with enabled SGX
+    * Or a node that is secured by design (such as a console - Xbox, PS and so on)
+* Golem Unlimited as described above can be used to host
+    * Sonm node
+    * Iexec node
+    * Which means that we could run both sonm/iexec node almost instantly had we implemented GU
+* 
