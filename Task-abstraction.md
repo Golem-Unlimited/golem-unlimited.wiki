@@ -1,13 +1,13 @@
 # Task abstraction
 
-We define task as a stateless function
+We define task as a independent function with internal state:
 
 ```
 f ( IN ) -> OUT
 ```
 
 which - while running - support communication in two directions:
-* inbound `Query` which can modify its behaviour (eg. terminate, change call params or invoke StateUpdate callback)
+* inbound `Query` which can modify its behaviour (eg. terminate, change call params or invoke `StateUpdate` callback)
 * and outbound `StateUpdate` callback, which sends current state to entity given at task creation or via `Query`
 
 
