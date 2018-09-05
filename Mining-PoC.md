@@ -7,7 +7,9 @@ Here are initial features overview:
 # Common
 * [ ] identity:
   * [x] generating
-  * [ ] serde
+  * [x] serde
+  * [x] sign/verify
+  * [x] en-/decrypt
 * [ ] protocol (json)
 * [ ] communication (web socket)
 * [x] config file reader
@@ -19,11 +21,12 @@ Here are initial features overview:
 * [ ] miner binaries server (web)
 
 # Provider specific
-* [ ] miner biaries preparation
+* [x] miner biaries preparation
+  * [x] xmr-stack for Monero https://github.com/golemfactory/golem-unlimited/releases
+  * [x] ethminer for Ethereum https://github.com/ethereum-mining/ethminer/releases/latest
 * [ ] provisioning
 * [ ] host direct execution
-  * [ ] start 
-  * [ ] stop
+  * [ ] _see flow below_
 
 # Details
 
