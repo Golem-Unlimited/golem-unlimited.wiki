@@ -1,6 +1,7 @@
 # gu-provider 
 
 ## CreateSession - 37
+will return `session_id`
 ```
 {
   "image": {
@@ -39,8 +40,9 @@
 ```
 
 ## GetSessions - 39
-empty json body
+will return vector of `PeerSessionInfo`
 ```
 {}
 ```
+empty json body
 
