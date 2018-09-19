@@ -15,6 +15,7 @@
 ## SessionUpdate - 38
 
 ### Start (async) and Exec (sync)
+`Start` will return `child_id` and `Exec` will return `command output`.
 ```
 {
   "session_id" : "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
