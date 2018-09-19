@@ -1,0 +1,45 @@
+# gu-provider 
+
+## CreateSession - 37
+```
+{
+  "image": {
+    "Url": "https://github.com/tworec/xmr-stak/releases/download/2.4.7-binaries/xmr-stak-MacOS.tgz"
+  },
+  "name": "monero mining",
+  "tags": [],
+  "note": "None"
+}
+```
+
+## SessionUpdate - 38
+
+### Start (async) and Exec (sync)
+```
+{
+  "session_id" : "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
+  "commands": [ 
+    {"Exec":{ "executable": "/bin/pwd", "args": [] } },
+    {"Exec":{ "executable": "/bin/echo", "args": ["lol"] } },
+    {"Start":{ "executable": "/bin/sleep", "args": ["177"] } },
+    {"Exec":{ "executable": "/bin/echo", "args": ["pol"] } }
+  ]
+}
+```
+
+### Stop (sync)
+```
+{
+  "session_id": "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
+  "commands": [
+    {"Stop": {"child_id": "78ebe66e-14b4-4ff7-aeba-8c148516e4ae"} }
+  ]
+}
+```
+
+## GetSessions - 39
+empty json body
+```
+{}
+```
+
