@@ -40,7 +40,7 @@ will return `session_id`
 ```
 
 ## GetSessions - 39
-will return vector of `PeerSessionInfo`
+will return `Vec<PeerSessionInfo>`
 ```
 {}
 ```
