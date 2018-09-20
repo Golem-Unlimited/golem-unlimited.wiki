@@ -14,6 +14,7 @@ will return `session_id`
 ```
 
 ## SessionUpdate - 38
+Will return `Vec<String>` with consecutive commands output. In case of error will stop processing further commands, and return shorter vec with failed command last.
 
 ### Start (async) and Exec (sync)
 `Start` will return `child_id` and `Exec` will return `command output`.
