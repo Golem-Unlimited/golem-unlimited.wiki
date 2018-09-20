@@ -5,7 +5,8 @@ will return `session_id`
 ```
 {
   "image": {
-    "Url": "https://github.com/tworec/xmr-stak/releases/download/2.4.7-binaries/xmr-stak-MacOS.tgz"
+    "cache_file": "xmr-stak.tgz",
+    "url": "https://github-production-release-asset-2e65be.s3.amazonaws.com/148301913/44f42780-b5c0-11e8-9758-6d85b9dc1485?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIWNJYAX4CSVEH53A%2F20180920%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20180920T154956Z&X-Amz-Expires=300&X-Amz-Signature=90b6dbbcf8c406bb9ee24bbcffa865f4d2807229a580c92f512b6d7b22f9d849&X-Amz-SignedHeaders=host&actor_id=0&response-content-disposition=attachment%3B%20filename%3Dxmr-stak-MacOS.tgz&response-content-type=application%2Foctet-stream"
   },
   "name": "monero mining",
   "tags": [],
