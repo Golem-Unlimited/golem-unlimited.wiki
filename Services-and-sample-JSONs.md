@@ -23,10 +23,10 @@ Will return `Vec<String>` with consecutive commands output. In case of error wil
 {
   "session_id" : "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
   "commands": [ 
-    {"Exec":{ "executable": "/bin/pwd", "args": [] } },
-    {"Exec":{ "executable": "/bin/echo", "args": ["lol"] } },
-    {"Start":{ "executable": "xmr-stak-MacOS/xmr-stak", "args": ["-C", "/Users/tworec/xmr-all-backends/pools.txt", "--noAMD"] } },
-    {"Exec":{ "executable": "/bin/echo", "args": ["pol"] } }
+    { "Start": {
+       "executable": "xmr-stak-MacOS/xmr-stak",
+       "args": ["-C", "/Users/tworec/xmr-all-backends/pools.txt", "--noAMD"]
+    } }
   ]
 }
 ```
