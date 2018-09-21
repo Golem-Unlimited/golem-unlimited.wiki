@@ -6,7 +6,7 @@ will return `session_id`
 {
   "image": {
     "cache_file": "xmr-stak.tgz",
-    "url": "https://github.com/tworec/xmr-stak/releases/download/2.4.7-binaries/xmr-stak-MacOS.tgz"
+    "url": "http://10.30.8.179:61622/app/images/monero-linux.tar.gz"
   },
   "name": "monero mining",
   "tags": [],
