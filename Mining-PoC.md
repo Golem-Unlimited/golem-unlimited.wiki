@@ -5,28 +5,40 @@ Initially only on Ubuntu CPU. Maybe GPU.
 Here are initial features overview:
 
 # Common
-* [ ] identity:
+* [x] identity:
   * [x] generating
   * [x] serde
   * [x] sign/verify
   * [x] en-/decrypt
-* [ ] protocol (json)
-* [ ] communication (web socket)
+* [x] protocol (json)
+* [x] communication (web socket)
 * [x] config file reader
 
 # Requestor (Hub) specific
 * [ ] UI (simple web)
-  * [ ] providers list
+  * [x] providers list
   * [ ] monero start on selected provider host 
 * [ ] miner binaries server (web)
 
 # Provider specific
-* [x] miner biaries preparation
+* [x] miner binaries preparation
   * [x] xmr-stack for Monero https://github.com/golemfactory/golem-unlimited/releases
   * [x] ethminer for Ethereum https://github.com/ethereum-mining/ethminer/releases/latest
-* [ ] provisioning
-* [ ] host direct execution
-  * [ ] _see flow below_
+* [x] provisioning
+* [x] host direct execution
+  * [x] create session
+    * [x] download
+      * [ ] support HTTP redirects 
+    * [ ] use cache
+    * [x] untgz
+    * [ ] remove dirs in case of failure
+  * [x] exec sync
+  * [x] start async
+  * [x] stop
+  * [x] get sessions
+  * [ ] add tags
+  * [ ] transmit file
+  * [ ] destroy session
 
 # Details
 
