@@ -25,7 +25,7 @@ Will return `Vec<String>` with consecutive commands output. In case of error wil
   "commands": [ 
     { "Start/Exec": {
        "executable": "xmr-stak-MacOS/xmr-stak",
-       "args": ["-C", "/Users/tworec/xmr-all-backends/pools.txt", "--noAMD"]
+       "args": ["--noAMD", "--httpd", "0", "-C", "/Users/tworec/xmr-all-backends/pools.txt"]
     } }
   ]
 }
