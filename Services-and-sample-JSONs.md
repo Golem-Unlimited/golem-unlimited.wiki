@@ -23,7 +23,7 @@ Will return `Vec<String>` with consecutive commands output. In case of error wil
 {
   "session_id" : "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
   "commands": [ 
-    { "Start": {
+    { "Start/Exec": {
        "executable": "xmr-stak-MacOS/xmr-stak",
        "args": ["-C", "/Users/tworec/xmr-all-backends/pools.txt", "--noAMD"]
     } }
@@ -32,6 +32,7 @@ Will return `Vec<String>` with consecutive commands output. In case of error wil
 ```
 
 ### Stop (sync)
+will return `Killed`
 ```
 {
   "session_id": "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
@@ -39,6 +40,13 @@ Will return `Vec<String>` with consecutive commands output. In case of error wil
     {"Stop": {"child_id": "78ebe66e-14b4-4ff7-aeba-8c148516e4ae"} }
   ]
 }
+```
+### Add and Del Tags
+will return `tags inserted. Current tags are: ["zima", "lato"]`
+```
+{"session_id" : "441631ad-8f10-427b-ad72-c1da9013b625", "commands": [ 
+  {"Add/Del-Tags": ["zima", "lato"]  }
+] }
 ```
 
 ## GetSessions - 39
@@ -49,7 +57,7 @@ will return `Vec<PeerSessionInfo>`
 empty json body
 
 ## DestroySession - 40
-will return _Session closed_.
+will return `Session closed`.
 ```
 {"session_id" : "cc2410e4-b287-43c1-9620-450a9ed200a6"}
 ```
