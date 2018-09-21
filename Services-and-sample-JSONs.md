@@ -48,3 +48,9 @@ will return `Vec<PeerSessionInfo>`
 ```
 empty json body
 
+## DestroySession - 40
+will return _Session closed_.
+```
+{"session_id" : "cc2410e4-b287-43c1-9620-450a9ed200a6"}
+```
+empty json body
