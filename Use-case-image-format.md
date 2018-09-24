@@ -2,7 +2,7 @@
 
 ```
 +[/]
-  + gu-mine 
+  + gu-mine.sh
   + app/ ...
 ```
 
@@ -10,7 +10,7 @@
 
 ```
 $ ./gu-mine spec
-  { "currency": 'XMR', "modes": ["CPU", "GPU"], "benchmark": {"CPU": 90, "GPU": 90} }
+  { "currency": 'XMR', "modes": ["CPU", "GPU"], "benchmark": {"CPU": 90, "GPU": 90, "DUAL": 90} }
 ```
 
 ```
@@ -20,12 +20,17 @@ $ ./gu-mine set-addr "0x979db95461652299c34e15df09441b8dfc4edf7a"
 
 ```
 $ ./gu-mine bench-cpu
-{"hashrate": 60}
+{"hashrate-cpu": 61}
 ```
 
 ```
 $ ./gu-mine bench-gpu
-{"hashrate": 60}
+{"hashrate-gpu": 505}
+```
+
+```
+$ ./gu-mine bench-dual
+{"hashrate-cpu": 62, "hashrate-gpu": 505}
 ```
 
 ```
@@ -38,3 +43,7 @@ $ ./gu-mine mine-gpu
 ....
 ```
 
+```
+$ ./gu-mine mine-dual
+....
+```
