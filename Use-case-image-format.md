@@ -10,7 +10,7 @@
 
 ```
 $ ./gu-mine spec
-  { "currency": 'XMR', "modes": ["CPU", "GPU"], "benchmark": ["CPU", "GPU"] }
+  { "currency": 'XMR', "modes": ["CPU", "GPU"], "benchmark": {"CPU": 90, "GPU": 90} }
 ```
 
 ```
