@@ -2,7 +2,7 @@
 
 ```
 +[/]
-  + gu-mine.sh
+  + gu-mine
   + app/ ...
 ```
 
