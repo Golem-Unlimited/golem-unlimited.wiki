@@ -17,15 +17,29 @@ will return `session_id`
 ## SessionUpdate - 38
 Will return `Vec<String>` with consecutive commands output. In case of error will stop processing further commands, and return shorter vec with failed command last.
 
-### Start (async) and Exec (sync)
-`Start` will return `child_id` and `Exec` will return `command output`.
+### Exec (sync)
+`Exec` will return `command output`.
 ```
 {
-  "session_id" : "9b4b4356-c73f-4e2d-9a7f-d38dd2aa2550",
+  "session_id" : "6a7ad4ff-1b78-4c6e-9210-72ef3f9a3ff8",
   "commands": [ 
-    { "Start/Exec": {
-       "executable": "xmr-stak-MacOS/xmr-stak",
-       "args": ["--noAMD", "--httpd", "0", "-C", "/Users/tworec/xmr-all-backends/pools.txt"]
+    { "Exec": {
+       "executable": "gu-mine",
+       "args": ["spec"]
+    } }
+  ]
+}
+```
+
+### Start (async)
+`Start` will return `child_id`
+```
+{
+  "session_id" : "6a7ad4ff-1b78-4c6e-9210-72ef3f9a3ff8",
+  "commands": [ 
+    { "Start": {
+       "executable": "gu-mine",
+       "args": ["mine-cpu"]
     } }
   ]
 }
