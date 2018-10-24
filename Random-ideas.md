@@ -1,1 +1,0 @@
-1. Providers with a high reputation that fail their computation, eg. because of hardware or network failure (not software failure) should allow the requestor to re-run computation in their environment for a much lower price. 
