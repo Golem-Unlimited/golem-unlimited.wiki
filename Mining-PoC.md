@@ -15,10 +15,10 @@ Here are initial features overview:
 * [x] config file reader
 
 # Requestor (Hub) specific
-* [ ] UI (simple web)
+* [x] UI (simple web)
   * [x] providers list
-  * [ ] monero start on selected provider host 
-* [ ] miner binaries server (web)
+  * [x] monero start on selected provider host 
+* [x] miner binaries server (web)
 
 # Provider specific
 * [x] miner binaries preparation
@@ -29,16 +29,16 @@ Here are initial features overview:
   * [x] create session
     * [x] download
       * [ ] support HTTP redirects 
-    * [ ] use cache
+    * [x] use cache
     * [x] untgz
-    * [ ] remove dirs in case of failure
+    * [x] remove dirs in case of failure
   * [x] exec sync
   * [x] start async
   * [x] stop
   * [x] get sessions
-  * [ ] add tags
+  * [x] add tags
   * [ ] transmit file
-  * [ ] destroy session
+  * [x] destroy session
 
 # Details
 
