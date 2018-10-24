@@ -1,1 +1,0 @@
-moved to https://github.com/golemfactory/golem-model/wiki/Task-abstraction
