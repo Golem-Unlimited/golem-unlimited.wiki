@@ -1,5 +1,9 @@
 # gu-provider 
 
+Following REST queries have POST requst type and are on endpoints:
+
+`http://{providerAddr}/m/{operationID}`
+
 ## CreateSession - 37
 will return `session_id`
 ```
