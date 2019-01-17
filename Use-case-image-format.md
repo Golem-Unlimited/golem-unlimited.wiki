@@ -47,3 +47,40 @@ $ ./gu-mine mine-gpu
 $ ./gu-mine mine-dual
 ....
 ```
+
+# Rendering
+
+```
+[+] gu-render
+ |- app/ ...
+ |- work/ ...
+ |- resources/ ...
+ |- output/ ...
+```
+
+```
+$ ./gu-render run [spec-path]
+```
+
+main entry point. runs spec-path default work/render-spec.json
+
+Format for render-spec.json
+
+```json
+{
+ "resolution": [800, 600],
+ // optional 
+ "samples": 100,
+ "frames": [1], // frame number
+ "start_task": 1, // todo ?
+ "output_format": "PNG",
+ "use_compositing": false,
+ "crops": [ 
+   {"outfilebasename" : "cat", "borders_x" : [ 0.0, 1.0 ], "borders_y" : [ 0.0, 1.0 ]}
+ ]
+}
+```
+
+
+
+
