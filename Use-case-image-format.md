@@ -66,7 +66,7 @@ main entry point. runs spec-path default work/render-spec.json
 
 Format for render-spec.json
 
-```json
+```javascript
 {
  "resolution": [800, 600],
  // optional 
