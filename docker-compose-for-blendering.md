@@ -50,7 +50,7 @@ git clone https://github.com/prekucki/gu-blender-mediator
 # run mediator
 input `--gw` (gateway) and `--dav` (storage) ip addresses
 ```
-GU_HUB_ADDR=172.18.0.5:61622 RUST_LOG=info cargo run -- --dav http://172.18.0.3:55011 --gw http://172.18.0.3:55001/
+GU_HUB_ADDR=172.18.0.5:61622 RUST_LOG=gu_blender_mediator=info cargo run -- --dav http://172.18.0.3:55011 --gw http://172.18.0.3:55001/
 ```
 
 # add a task to requestor
