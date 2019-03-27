@@ -32,7 +32,7 @@ export GU_HUB_ADDR=172.18.0.5:61622
 for i in $(seq 1 5); do docker-compose exec --index=$i gu-prov gu-provider hubs connect -S $GU_HUB_ADDR; done
 ```
 # show requestor network
-the only position on the list should be gateway
+when showing requestor network, the only position on the list should be gateway
 ```
 docker-compose exec requestor golemcli network show
 docker-compose exec gw golemcli network show
