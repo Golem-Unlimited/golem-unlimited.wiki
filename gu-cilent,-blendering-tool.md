@@ -1,0 +1,3 @@
+[gu-client](https://github.com/golemfactory/golem-unlimited/blob/release/0.2/gu-client/examples/gu-client.rs) is a command line tool that can render images, animations from blender sources on Golem Unlimited cluster.
+
+To use it, set the GU_HUB_ADDR environment variable. A selected address has to be reachable for all of the gu-providers that will execute blendering jobs requested by `gu-client render` command.
