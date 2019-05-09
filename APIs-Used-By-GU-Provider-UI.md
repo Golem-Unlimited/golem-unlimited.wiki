@@ -4,11 +4,15 @@
 
 ### Setting and Getting Node Permissions
 
-`GET /{node_id_or_auto}` - returns true or false for a given node (auto = check if auto is enabled)
+`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "mode": "auto"/"manual", "allow": [ "0x123...", ...] }
 
-`PUT /{node_id_or_auto}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain host_name (e.g. myhub) and address (e.g. 127.0.0.1:61622)
+`POST /nodes` - sets permissions, body as in GET /nodes
 
-`DELETE /{node_id_or_auto}` - deny connections to the node
+`PUT /nodes/{nodeId}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain host_name (e.g. myhub) and address (e.g. 127.0.0.1:61622).
+
+`DELETE /nodes/{nodeId}` - deny connections to the node.
+
+`GET /nodes?saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
 
 ### Getting Saved Nodes
 
