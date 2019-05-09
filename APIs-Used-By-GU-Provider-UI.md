@@ -6,13 +6,13 @@
 
 `GET /{node_id_or_auto}` - returns true or false for a given node (auto = check if auto is enabled)
 
-`PUT /{node_id_or_auto}` - allow connections to the node (or turns on auto mode) and saves to the saved list
+`PUT /{node_id_or_auto}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain host_name (e.g. myhub) and address (e.g. 127.0.0.1:61622)
 
 `DELETE /{node_id_or_auto}` - deny connections to the node
 
 ### Getting Saved Nodes
 
-`GET /saved` - returns a JSON list of 
+`GET /saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
 
 ## Existing API
 
