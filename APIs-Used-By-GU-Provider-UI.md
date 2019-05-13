@@ -16,6 +16,10 @@
 
 `GET /nodes?saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
 
+## Lan List API
+
+`GET /lan/list` - returns all hubs in the local network
+
 ## Existing API
 
 `GET /connections/mode/auto?save=1`
