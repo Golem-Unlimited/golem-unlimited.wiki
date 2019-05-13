@@ -12,11 +12,9 @@
 
 `DELETE /nodes/{nodeId}` - deny connections to the node.
 
-`GET /nodes?saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
-
 ### Getting Saved Nodes
 
-`GET /saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
+`GET /nodes?saved` - returns a JSON list of saved hubs (fields: address, host_name, node_id)
 
 ## Existing API
 
