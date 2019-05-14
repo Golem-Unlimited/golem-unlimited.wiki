@@ -8,6 +8,8 @@
 
 `POST /nodes` - sets permissions, body as in GET /nodes
 
+`GET /nodes/{nodeId}` - returns node permission status (true/false). If nodeId == "auto", return true if auto is enabled.
+
 `PUT /nodes/{nodeId}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain host_name (e.g. myhub) and address (e.g. 127.0.0.1:61622). If nodeId == "auto", then allow connections from all hubs.
 
 `DELETE /nodes/{nodeId}` - deny connections to the node. If nodeId == "auto", then deny connections from unknown hubs.
