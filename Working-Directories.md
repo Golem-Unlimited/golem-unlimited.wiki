@@ -1,16 +1,16 @@
 # Types of directories
 
-* configuration - for user ~/.config/golemunlimited/
-* application data - for user ~/.local/var/golemunlimited/
-* cache data - for user ~/.cache/golemunlimied/
-* process status (pid, .. sockets, etc) - ~/.local/run/golemunlimited/
+* configuration - for user = $XDG_CONFIG_HOME, typically ~/.config/golemunlimited
+* application data - for user = ~~\~/.local/share/golemunlimited/var/~~ $XDG_DATA_HOME/var, typically ~/.local/share/golemunlimited/var
+* cache data - for user = $XDG_CACHE_HOME, typically ~/.cache/golemunlimited
+* process status (pid, .. sockets, etc) = ~/.local/share/golemunlimited/run $XDG_RUNTIME_DIR
 
 # System Defaults
 
 * configuration = /var/lib/golemu/conf
 * application data = /var/lib/golemu/data
 * cache data = /var/cache/golemu/
-* process status (pid, .. sockets, etc) - /var/run/golemu
+* process status (pid, .. sockets, etc) = /var/run/golemu
 
 # Path overrides
 
