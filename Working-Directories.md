@@ -1,7 +1,7 @@
 # Types of directories
 
 * configuration - for user = ~/.config/golemunlimited (XDG_CONFIG_HOME)
-* application data - for user = typically ~/.local/share/golemunlimited/data (XDG_DATA_HOME/data)
+* application data - for user = ~/.local/share/golemunlimited/data (XDG_DATA_HOME/data)
 * cache data - for user = ~/.cache/golemunlimited (XDG_CACHE_HOME)
 * process status (pid, .. sockets, etc) = ~/.local/share/golemunlimited/run (XDG_DATA_HOME/run); /var/run/{uid}/ is not used, because it is available only when the user is logged in
 
