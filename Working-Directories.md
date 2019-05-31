@@ -1,4 +1,4 @@
-# Types of directories
+# Local Directories (run with --user)
 
 * configuration - for user = ~/.config/golemunlimited (XDG_CONFIG_HOME)
 * application data - for user = ~/.local/share/golemunlimited/data (XDG_DATA_HOME/data)
@@ -12,7 +12,7 @@
 * cache data = /var/cache/golemu/
 * process status (pid, .. sockets, etc) = /var/run/golemu
 
-# Path overrides
+# Path Overrides
 
 | **Env. variable name** | **Description** |
 | --- | --- |
