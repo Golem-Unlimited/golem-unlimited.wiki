@@ -12,7 +12,7 @@
 
 ###### TODO: Not Implemented Yet
 
-`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "mode": "auto"/"manual", "allow": [ "0x123...", ...] }
+`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "auto": true, "allow": [ "0x123...", ...] }
 
 `POST /nodes` - sets permissions, body as in GET /nodes
 
