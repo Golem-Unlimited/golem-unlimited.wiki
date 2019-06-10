@@ -2,7 +2,7 @@
 
 ## Current Situation
 
-Currently, Golem Unlimited Provider supports running:
+Currently, Golem Unlimited supports running:
 * Native binaries (Linux, macOS, Windows)
 * Docker images.
 
@@ -12,7 +12,7 @@ Currently, Golem Unlimited Provider supports running:
 
 Golem Unlimited Provider should contain a QEMU-based tool for running arbitrary images containing applications that need distributed computing power.
 
-### Why Not Docker
+### Docker Disadvantages
 
 Most computers in typical home and office networks run on Windows or on macOS, where Docker is a large download. A QEMU-based solution would be an order of magnitude smaller and run at a similar speed (this was tested by us). Even on Linux, Docker is a larger download.
 
@@ -45,6 +45,20 @@ Authenticated apps can have multiple permissions. They can be authorized to run 
 | Allow Images | A list of a hashes (e.g. SHA-3) of allowed images |
 | Allow Images Signed By | A list of public keys of third parties that can provide allowed images |
 
-# Resource Management
+# Task Management
+
+TODO: more research needed.
+
+## Task Priorities
+
+Sometimes it is necessary to start a new high-priority task while providers are running some low-priority task. The hub should stop or suspend low-priority task until the high-priority tasks are completed.
+
+## Golem Unlimited Provider Statistics
+
+The web user interface of Golem Unlimited Hub should display information (disk and CPU usage, running tasks etc.) related to the nodes that are connected to it.
 
 # Networking
+
+Golem Unlimited Provider should allow creating virtual network containing all provider nodes, so that they can communicate with each other even if their IP addresses change.
+
+TODO: This topic should be researched.
