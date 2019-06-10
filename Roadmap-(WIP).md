@@ -1,0 +1,50 @@
+# Runtime Environments
+
+## Current Situation
+
+Currently, Golem Unlimited Provider supports running:
+* Native binaries (Linux, macOS, Windows)
+* Docker images.
+
+## Plans For The Future
+
+### QEMU-based Runtime 
+
+Golem Unlimited Provider should contain a QEMU-based tool for running arbitrary images containing applications that need distributed computing power.
+
+### Why Not Docker
+
+Most computers in typical home and office networks run on Windows or on macOS, where Docker is a large download. A QEMU-based solution would be an order of magnitude smaller and run at a similar speed (this was tested by us). Even on Linux, Docker is a larger download.
+
+### Alternatives
+
+Amazon Firecracker is a lightweight virtualization technology, but it requires Intel CPUs (with planned Arm and AMD support) and Linux as a host OS; QEMU runs on Windows PCs and on Macs.
+
+### Comparison
+
+|  | Binary Files | Docker Runtime | QEMU-based Runtime  | Firecracker |
+|--|--|--|--|--|
+| Runtime Size | Run Natively | Large | Small | Small |
+| Memory Usage | Native | Memory Shared Between Instances | Each Instance Allocates Separate Memory | Each Instance Allocates Separate Memory |
+| Runtime Speed | Native | Typically Nearly Native | Typically Nearly Native | Typically Nearly Native |
+| Supports All OSes and CPUs | Yes, Separate Binaries | Yes | Yes | Only Linux and Intel CPUs |
+
+# Authentication and Authorization
+
+## Authentication Using Keys
+
+Golem Unlimited Provider should support authentication using keys. An app should authenticate itself using an API call before starting a new session and before uploading an image.
+
+## Authorization
+
+Authenticated apps can have multiple permissions. They can be authorized to run selected images on selected providers. Golem Unlimited Hub should keep and verify the permissions.
+
+| App Permission | Description |
+|--|--|
+| Allow To Run On Providers | A list of provider nodes that can be added to the app session |
+| Allow Images | A list of a hashes (e.g. SHA-3) of allowed images |
+| Allow Images Signed By | A list of public keys of third parties that can provide allowed images |
+
+# Resource Management
+
+# Networking
