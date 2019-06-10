@@ -27,7 +27,7 @@ Amazon Firecracker is a lightweight virtualization technology, but it requires I
 | Runtime Size | Run Natively | Large | Small | Small |
 | Memory Usage | Native | Memory Shared Between Instances | Each Instance Allocates Separate Memory | Each Instance Allocates Separate Memory |
 | Runtime Speed | Native | Typically Nearly Native | Typically Nearly Native | Typically Nearly Native |
-| Supports All OSes and CPUs | Yes, Separate Binaries | Yes | Yes | Only Linux and Intel CPUs |
+| Supports Popular OSes and CPUs | Yes, Separate Binaries | Yes | Yes | Only Linux and Intel CPUs |
 
 # Authentication and Authorization
 
