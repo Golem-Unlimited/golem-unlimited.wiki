@@ -8,13 +8,13 @@ Currently, Golem Unlimited supports running:
 
 ## Plans For The Future
 
-### QEMU-based Runtime 
+### gVMkit: QEMU-based Runtime 
 
-Golem Unlimited Provider should contain a QEMU-based tool for running arbitrary images containing applications that need distributed computing power.
+Golem Unlimited Provider should contain a QEMU-based tool called gVMkit for running arbitrary images containing applications that need distributed computing power.
 
 ### Docker Disadvantages
 
-Most computers in typical home and office networks run on Windows or on macOS, where Docker is a large download. A QEMU-based solution would be an order of magnitude smaller and run at a similar speed (this was tested by us). Even on Linux, Docker is a larger download.
+Most computers in typical home and office networks run on Windows or on macOS, where Docker is a large download. A QEMU-based gVMkit would be an order of magnitude smaller and run at a similar speed (this was tested by us). Even on Linux, Docker is a larger download.
 
 ### Alternatives
 
@@ -22,7 +22,7 @@ Amazon Firecracker is a lightweight virtualization technology, but it requires I
 
 ### Comparison
 
-|  | Binary Files | Docker Runtime | QEMU-based Runtime  | Firecracker |
+|  | Binary Files | Docker Runtime | gVMkit  | Firecracker |
 |--|--|--|--|--|
 | Runtime Size | Run Natively | Large | Small | Small |
 | Memory Usage | Native | Memory Shared Between Instances | Each Instance Allocates Separate Memory | Each Instance Allocates Separate Memory |
