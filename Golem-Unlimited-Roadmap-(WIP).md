@@ -59,6 +59,13 @@ The web user interface of Golem Unlimited Hub should display information (disk a
 
 # Networking
 
-Golem Unlimited Provider should allow creating virtual network containing all provider nodes, so that they can communicate with each other even if their IP addresses change.
+## Virtual Network
 
-TODO: This topic should be researched.
+Golem Unlimited Provider should allow creating virtual network containing all provider nodes, so that they can communicate with each other even if their external IP addresses change.
+
+If gVMkit is used, all input and output from the runtime environment should be routed to other nodes in the virtual network. The process running the VM should only see this virtual network.
+
+QEMU has many network-related options, e.g. `-netdev socket`, `-netdev tap`, `-netdev l2tpv3`. More info:  
+https://qemu.weilnetz.de/doc/qemu-doc.html#Network-options
+
+The `-netdev socket` QEMU option with `mcast=` param can be used to create a network that connects several QEMU VMs. It uses a UDP multicast socket to create a communication bus for other VMs in the network.
