@@ -54,8 +54,6 @@ Authenticated apps can have multiple permissions. They can be authorized to run 
 
 # Task Management
 
-TODO: more research needed.
-
 ## Task Priorities
 
 Sometimes it is necessary to start a new high-priority task while providers are running some low-priority task. The hub should stop or suspend low-priority task until the high-priority tasks are completed.
@@ -63,6 +61,19 @@ Sometimes it is necessary to start a new high-priority task while providers are 
 ## Golem Unlimited Provider Statistics
 
 The web user interface of Golem Unlimited Hub should display information (disk and CPU usage, running tasks etc.) related to the nodes that are connected to it.
+
+## Node Information API
+
+Golem Unlimited Hub should have a new API that returns usage statistics for Golem Unlimited Providers that are connected to the hub. The user can use this information e.g. to add only unused providers to the session.
+
+Specification:
+
+| URL | Returned Value |
+|--|--|
+| /inf/storage | { gib = ...,  } |
+| /inf/cpu | { architecture = "x86", bit = [32,64], cores = ..., threads = ... } |
+| /inf/mem | { gib = ..., total = ... } |
+| /inf/os | { name = ... } |
 
 # Networking
 
