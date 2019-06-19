@@ -62,7 +62,7 @@ Sometimes it is necessary to start a new high-priority task while providers are 
 
 The web user interface of Golem Unlimited Hub should display information (disk and CPU usage, running tasks etc.) related to the nodes that are connected to it.
 
-## Node Information API
+## Provider Information API
 
 Golem Unlimited Hub should have a new API that returns usage statistics for Golem Unlimited Providers that are connected to the hub. The user can use this information e.g. to add only unused providers to the session.
 
@@ -70,10 +70,10 @@ Specification:
 
 | URL | Returned Value |
 |--|--|
-| /inf/storage | { gib = ...,  } |
-| /inf/cpu | { architecture = "x86", bit = [32,64], cores = ..., threads = ... } |
-| /inf/mem | { gib = ..., total = ... } |
-| /inf/os | { name = ... } |
+| /peers/{nodeId}/inf/storage | { gib = ...,  } |
+| /peers/{nodeId}/inf/cpu | { architecture = "x86", bit = [32,64], cores = ..., threads = ... } |
+| /peers/{nodeId}/inf/mem | { gib = ..., total = ... } |
+| /peers/{nodeId}/inf/os | { name = ... } |
 
 # Networking
 
