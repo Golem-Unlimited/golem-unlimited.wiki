@@ -26,10 +26,10 @@
 
 ## Existing API
 
-`GET /connections/mode/auto?save=1`
+`PUT /connections/mode/auto?save=1`
 
-`GET /connections/mode/manual?save=1`
+`PUT /connections/mode/manual?save=1`
 
-`GET /connections/connect?save=1`
+`POST /connections/connect?save=1` with request body = [ "0x123..." ]
 
-`GET /connections/disconnect?save=1`
+`POST /connections/disconnect?save=1` with request body = [ "0x123..." ]
