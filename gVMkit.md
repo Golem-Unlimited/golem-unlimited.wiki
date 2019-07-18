@@ -2,6 +2,10 @@
 
 ## How it works
 
+### Why it's necessary
+
+See: https://github.com/golemfactory/golem-unlimited/wiki/Golem-Unlimited-Roadmap#Runtime-Environments
+
 ### Modified QEMU
 
 - gVMkit is a modified QEMU - without most drivers.
