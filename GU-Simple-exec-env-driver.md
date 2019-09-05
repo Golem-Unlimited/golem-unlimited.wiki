@@ -45,9 +45,9 @@ Plugins will be scanned in directories:
 ## Creation of new deployment
 
 1. Downloads image
-2. Validate new image by running: `<driver> validate-image <path to image>`
-3. Creates deployment workdir. Writes create options to `<workdir>\deployment-sepc.json`.
-4. Creates deployment by running `<driver> create --image <path to image> --workdir <workdir> --spec <path-to-deployment-spec>
+2. Validate new image by running: `{driver} validate-image <path to image>`
+3. Creates deployment workdir. Writes create options to `{workdir}\deployment-sepc.json`.
+4. Creates deployment by running `{driver} create --image {path to image} --workdir {workdir} --spec {path-to-deployment-spec}`
 
 ## Open command
 
