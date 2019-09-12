@@ -4,13 +4,13 @@
 
 ### Setting and Getting Node Permissions
 
-`GET /nodes/{nodeId}` - returns node permission status (true/false). If nodeId == "auto", return true if auto is enabled.
+`GET /nodes/{nodeId}` - returns node permission status (0, 1, 2 - no permission, sandbox, full access). If nodeId == "auto", return default permissions for local nodes.
 
-`PUT /nodes/{nodeId}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain host_name (e.g. myhub) and address (e.g. 127.0.0.1:61622). If nodeId == "auto", then allow connections from all hubs.
+`PUT /nodes/{nodeId}` - allow connections to the node (or turns on auto mode) and save hub information; body must contain hostName (e.g. myhub), address (e.g. 127.0.0.1:61622) and accessLevel (0, 1 or 2). If nodeId == "auto", then allow connections from all hubs.
 
 `DELETE /nodes/{nodeId}` - deny connections to the node. If nodeId == "auto", then deny connections from unknown hubs.
 
-`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "auto": true, "allow": [ "0x123...", ...] }
+`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "auto": 2, "allow": [ "0x123...", ...] }
 
 ###### TODO: Not Implemented Yet
 
