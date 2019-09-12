@@ -10,9 +10,9 @@
 
 `DELETE /nodes/{nodeId}` - deny connections to the node. If nodeId == "auto", then deny connections from unknown hubs.
 
-`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "auto": 2, "allow": [ "0x123...", ...] }
+###### TODO: Not Used, Not Implemented Yet
 
-###### TODO: Not Implemented Yet
+`GET /nodes` - returns nodes that are allowed to connect and auto/manual status: { "auto": 2, "allow": [ "0x123...", ...] }
 
 `POST /nodes` - sets permissions, body as in GET /nodes
 
