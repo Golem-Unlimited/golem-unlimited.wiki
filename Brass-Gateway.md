@@ -9,6 +9,9 @@ Technically it will be a slimmed down Golem Brass Node, written in python.
 It will support Golem P2P and Task protocols. It will have its own identity.
 
 ## Specification
+
+[API](https://editor.swagger.io/?url=https://raw.githubusercontent.com/golemfactory/golem/gu-gateway/golem/gugateway/swagger.yaml)
+
 Diagram below shows interactions between Golem Unlimited, Gateway and the Golem Network.
 
 Most connections between GU and Gateway are over REST protocol, but there are also a few resource transfer protocol connections (marked green color).
